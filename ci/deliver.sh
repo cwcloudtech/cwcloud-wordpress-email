@@ -20,4 +20,4 @@ done
 
 git add .
 git commit -m "New release of archives plugin"
-git push origin main
+git push origin main -f
